@@ -31,6 +31,18 @@
   ],
   "prefer_related_applications": false,
   "related_applications": [],
+  "scope_extensions": [],
+  "file_handlers": [],
+  "protocol_handlers": [],
+  "launch_handler": {
+    "client_mode": ["navigate-existing", "auto"]
+  },
+  "edge_side_panel": {
+    "preferred_width": 420
+  },
+  "note_taking": {
+    "new_note_url": "./"
+  },
   "icons": [
     {
       "src": "icons/icon-192x192.png",
