@@ -20,10 +20,10 @@
       const reg = await navigator.serviceWorker.register("./service-worker.js", { scope: "./" });
       set(`Service worker ready (scope: ${reg.scope}) • ${navigator.onLine ? "Online" : "Offline"}`);
     } catch (err) {
-      set("Service worker failed to register");
-      // Avoid noisy console output in production by default; surface details only when needed.
+      const e = err instanceof Error ? err : new Error(String(err));
+      set(`Service worker failed to register: ${e.name}${e.message ? ` — ${e.message}` : ""}`);
       // eslint-disable-next-line no-console
-      console.warn(err);
+      console.warn("Service worker registration error:", err);
     }
   });
 })();

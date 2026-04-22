@@ -1,12 +1,18 @@
 {
+  "id": "./",
   "name": "JSPWA",
   "short_name": "JSPWA",
   "description": "A Progressive Web App.",
+  "lang": "en",
+  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "any",
   "background_color": "#ffffff",
   "theme_color": "#0b5fff",
+  "categories": ["utilities", "productivity"],
   "icons": [
     {
       "src": "icons/icon-192x192.png",
@@ -31,6 +37,20 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Home",
+      "short_name": "Home",
+      "url": "./",
+      "icons": [{ "src": "icons/icon-192x192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Offline",
+      "short_name": "Offline",
+      "url": "./offline.html",
+      "icons": [{ "src": "icons/icon-192x192.png", "sizes": "192x192", "type": "image/png" }]
     }
   ]
 }
