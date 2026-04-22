@@ -13,6 +13,24 @@
   "background_color": "#ffffff",
   "theme_color": "#0b5fff",
   "categories": ["utilities", "productivity"],
+  "screenshots": [
+    {
+      "src": "screenshots/screen-1.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Home screen"
+    },
+    {
+      "src": "screenshots/screen-2.png",
+      "sizes": "720x540",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Home screen (wide)"
+    }
+  ],
+  "prefer_related_applications": false,
+  "related_applications": [],
   "icons": [
     {
       "src": "icons/icon-192x192.png",
